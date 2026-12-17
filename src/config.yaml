@@ -18,7 +18,7 @@ metadata:
   openGraph:
     site_name: 合同会社ぼんど
     images:
-      - url: '~/assets/images/bond-logo-thumb.png'
+      - url: '~/assets/images/ogp-default.png'
         width: 1200
         height: 630
     type: website
